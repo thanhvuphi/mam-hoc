@@ -1,0 +1,1562 @@
+{
+  "1-1-math": [
+    {
+      "q": "Có 3 bút đỏ và 2 bút xanh. Có tất cả mấy chiếc bút?",
+      "options": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "why": "Bắt đầu từ 3, em đếm thêm hai lần: 4, 5. Vậy 3 + 2 = 5 chiếc bút."
+    },
+    {
+      "q": "Số nào đứng ngay sau số 7?",
+      "options": [
+        "8",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "why": "Đếm theo thứ tự: 6, 7, 8, 9. Ngay sau 7 là 8."
+    },
+    {
+      "q": "Có 6 con vịt, 2 con lên bờ. Còn mấy con dưới ao?",
+      "options": [
+        "8",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "why": "Hai con lên bờ nên số vịt dưới ao ít đi. Lấy 6 − 2 = 4 con."
+    },
+    {
+      "q": "Đồ vật nào có mặt dạng hình tròn?",
+      "options": [
+        "Mặt quyển vở",
+        "Mặt viên gạch vuông",
+        "Mặt đồng xu tròn"
+      ],
+      "answer": 2,
+      "why": "Đường bao của mặt đồng xu tròn là một đường cong khép kín, không có góc."
+    },
+    {
+      "q": "Số nào bé nhất trong ba số 4, 9, 2?",
+      "options": [
+        "2",
+        "4",
+        "9"
+      ],
+      "answer": 0,
+      "why": "Khi đếm từ 1, em gặp 2 trước 4 và 9. Vì vậy 2 bé nhất."
+    }
+  ],
+  "1-2-math": [
+    {
+      "q": "Số gồm 4 chục và 3 đơn vị là số nào?",
+      "options": [
+        "43",
+        "34",
+        "47"
+      ],
+      "answer": 0,
+      "why": "Bốn chục là 40. Thêm 3 đơn vị ta được 40 + 3 = 43."
+    },
+    {
+      "q": "Lan có 25 que tính và được thêm 12 que. Lan có bao nhiêu que?",
+      "options": [
+        "27",
+        "37",
+        "13"
+      ],
+      "answer": 1,
+      "why": "Cộng chục với chục: 20 + 10 = 30. Cộng đơn vị: 5 + 2 = 7. Gộp lại được 37 que."
+    },
+    {
+      "q": "Bút chì dài 12 cm, bút sáp dài 8 cm. Bút nào dài hơn?",
+      "options": [
+        "Bút sáp",
+        "Hai bút bằng nhau",
+        "Bút chì"
+      ],
+      "answer": 2,
+      "why": "Hai độ dài có cùng đơn vị cm. Vì 12 lớn hơn 8 nên bút chì dài hơn."
+    },
+    {
+      "q": "Hôm nay là thứ Ba. Ngày mai là thứ mấy?",
+      "options": [
+        "Thứ Tư",
+        "Thứ Hai",
+        "Thứ Năm"
+      ],
+      "answer": 0,
+      "why": "Các ngày liên tiếp là thứ Hai, thứ Ba, thứ Tư. Ngày liền sau thứ Ba là thứ Tư."
+    },
+    {
+      "q": "Có 48 nhãn vở, đã dùng 6 nhãn. Còn mấy nhãn?",
+      "options": [
+        "44",
+        "42",
+        "54"
+      ],
+      "answer": 1,
+      "why": "Bớt 6 ở hàng đơn vị: 8 − 6 = 2. Giữ 4 chục nên còn 42 nhãn."
+    }
+  ],
+  "2-1-math": [
+    {
+      "q": "Tính 36 + 27.",
+      "options": [
+        "63",
+        "53",
+        "73"
+      ],
+      "answer": 0,
+      "why": "6 + 7 = 13, viết 3 nhớ 1 chục. Có 3 + 2 + 1 = 6 chục, nên kết quả là 63."
+    },
+    {
+      "q": "Thùng có 52 quả bóng. Lấy ra 18 quả thì còn mấy quả?",
+      "options": [
+        "44",
+        "34",
+        "36"
+      ],
+      "answer": 1,
+      "why": "Bớt 10 quả còn 42. Bớt tiếp 8 quả còn 34, vậy 52 − 18 = 34."
+    },
+    {
+      "q": "Dây đỏ dài 2 dm. Dây đỏ dài bao nhiêu xăng-ti-mét?",
+      "options": [
+        "2 cm",
+        "12 cm",
+        "20 cm"
+      ],
+      "answer": 2,
+      "why": "Một đề-xi-mét bằng 10 cm. Hai đề-xi-mét bằng 10 + 10 = 20 cm."
+    },
+    {
+      "q": "Bình nặng 7 kg, túi nặng hơn bình 5 kg. Túi nặng bao nhiêu?",
+      "options": [
+        "12 kg",
+        "2 kg",
+        "11 kg"
+      ],
+      "answer": 0,
+      "why": "Túi nặng hơn bình nên cộng phần nặng hơn: 7 + 5 = 12 kg."
+    },
+    {
+      "q": "Điền số còn thiếu: 18, 20, 22, …, 26.",
+      "options": [
+        "23",
+        "24",
+        "25"
+      ],
+      "answer": 1,
+      "why": "Mỗi số tăng thêm 2. Lấy 22 + 2 = 24 rồi kiểm tra 24 + 2 = 26."
+    }
+  ],
+  "2-2-math": [
+    {
+      "q": "Có 5 đĩa, mỗi đĩa 2 bánh. Có tất cả mấy bánh?",
+      "options": [
+        "7",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "why": "Đếm theo từng đôi: 2, 4, 6, 8, 10. Vậy 2 × 5 = 10 bánh."
+    },
+    {
+      "q": "Chia đều 20 chiếc kẹo vào 5 túi. Mỗi túi có mấy chiếc?",
+      "options": [
+        "5",
+        "15",
+        "4"
+      ],
+      "answer": 2,
+      "why": "Tìm số kẹo trong một túi bằng phép chia: 20 : 5 = 4. Kiểm tra 4 × 5 = 20."
+    },
+    {
+      "q": "Chữ số 6 trong số 364 có giá trị bao nhiêu?",
+      "options": [
+        "60",
+        "6",
+        "600"
+      ],
+      "answer": 0,
+      "why": "Trong 364, số 6 đứng ở hàng chục. Sáu chục bằng 60."
+    },
+    {
+      "q": "Đường gấp khúc gồm hai đoạn dài 8 cm và 7 cm. Đường đó dài bao nhiêu?",
+      "options": [
+        "1 cm",
+        "15 cm",
+        "16 cm"
+      ],
+      "answer": 1,
+      "why": "Độ dài đường gấp khúc bằng tổng độ dài các đoạn. Lấy 8 + 7 = 15 cm."
+    },
+    {
+      "q": "Tổ Một trồng 14 cây, tổ Hai trồng 11 cây. Hai tổ trồng tất cả bao nhiêu cây?",
+      "options": [
+        "3 cây",
+        "24 cây",
+        "25 cây"
+      ],
+      "answer": 2,
+      "why": "Cụm “tất cả” yêu cầu gộp số cây của hai tổ. Ta tính 14 + 11 = 25 cây."
+    }
+  ],
+  "3-1-math": [
+    {
+      "q": "Một hộp có 7 bút. Có 6 hộp như vậy thì có bao nhiêu bút?",
+      "options": [
+        "13",
+        "42",
+        "36"
+      ],
+      "answer": 1,
+      "why": "Mỗi nhóm có 7 bút và có 6 nhóm. Lấy 7 × 6 = 42 bút."
+    },
+    {
+      "q": "Có 29 quả cam, xếp vào các túi, mỗi túi 4 quả. Xếp đầy mấy túi và thừa mấy quả?",
+      "options": [
+        "6 túi, thừa 5 quả",
+        "8 túi, thừa 1 quả",
+        "7 túi, thừa 1 quả"
+      ],
+      "answer": 2,
+      "why": "4 × 7 = 28 và 29 − 28 = 1. Một quả còn lại chưa đủ để xếp thêm một túi."
+    },
+    {
+      "q": "Một đoạn dây dài 48 cm. Một phần sáu đoạn dây dài bao nhiêu?",
+      "options": [
+        "8 cm",
+        "6 cm",
+        "42 cm"
+      ],
+      "answer": 0,
+      "why": "Chia 48 cm thành 6 phần bằng nhau. Mỗi phần dài 48 : 6 = 8 cm."
+    },
+    {
+      "q": "Tính 5 + 3 × 4.",
+      "options": [
+        "32",
+        "17",
+        "20"
+      ],
+      "answer": 1,
+      "why": "Thực hiện phép nhân trước: 3 × 4 = 12. Sau đó cộng 5 + 12 = 17."
+    },
+    {
+      "q": "Gấp 9 lên 4 lần được số nào?",
+      "options": [
+        "13",
+        "5",
+        "36"
+      ],
+      "answer": 2,
+      "why": "Gấp một số lên 4 lần nghĩa là nhân số đó với 4. Lấy 9 × 4 = 36."
+    }
+  ],
+  "3-2-math": [
+    {
+      "q": "Hình chữ nhật dài 8 cm, rộng 5 cm. Chu vi là bao nhiêu?",
+      "options": [
+        "40 cm",
+        "13 cm",
+        "26 cm"
+      ],
+      "answer": 2,
+      "why": "Chu vi là tổng bốn cạnh: 8 + 5 + 8 + 5 = 26 cm. Tích hai cạnh cho diện tích."
+    },
+    {
+      "q": "Hình vuông có cạnh 6 cm. Diện tích bằng bao nhiêu?",
+      "options": [
+        "36 cm²",
+        "24 cm²",
+        "12 cm²"
+      ],
+      "answer": 0,
+      "why": "Mỗi hàng có 6 ô vuông đơn vị và có 6 hàng. Diện tích là 6 × 6 = 36 cm²."
+    },
+    {
+      "q": "Số nào lớn nhất?",
+      "options": [
+        "47 201",
+        "47 210",
+        "46 999"
+      ],
+      "answer": 1,
+      "why": "So từ trái sang phải. 47 nghìn lớn hơn 46 nghìn. Trong hai số đầu, 210 lớn hơn 201."
+    },
+    {
+      "q": "Một quyển vở giá 6 000 đồng. Mua 3 quyển, trả 20 000 đồng thì nhận lại bao nhiêu?",
+      "options": [
+        "18 000 đồng",
+        "14 000 đồng",
+        "2 000 đồng"
+      ],
+      "answer": 2,
+      "why": "Ba quyển hết 6 000 × 3 = 18 000 đồng. Tiền nhận lại là 20 000 − 18 000 = 2 000 đồng."
+    },
+    {
+      "q": "Buổi đọc sách bắt đầu lúc 8 giờ 10 phút, kết thúc lúc 8 giờ 45 phút. Buổi đọc kéo dài bao lâu?",
+      "options": [
+        "35 phút",
+        "55 phút",
+        "45 phút"
+      ],
+      "answer": 0,
+      "why": "Hai thời điểm cùng thuộc giờ thứ 8. Lấy 45 − 10 = 35 phút."
+    }
+  ],
+  "4-1-math": [
+    {
+      "q": "Chữ số 7 trong số 572 316 có giá trị bao nhiêu?",
+      "options": [
+        "7 000",
+        "700 000",
+        "70 000"
+      ],
+      "answer": 2,
+      "why": "Đếm hàng từ phải sang trái. Chữ số 7 ở hàng chục nghìn nên có giá trị 70 000."
+    },
+    {
+      "q": "Số “ba triệu không trăm linh năm nghìn hai trăm” viết thế nào?",
+      "options": [
+        "3 005 200",
+        "3 050 200",
+        "3 500 200"
+      ],
+      "answer": 0,
+      "why": "Tách theo lớp: lớp triệu là 3, lớp nghìn là 005, lớp đơn vị là 200. Ghép lại được 3 005 200."
+    },
+    {
+      "q": "Hai tấn và ba tạ bằng bao nhiêu ki-lô-gam?",
+      "options": [
+        "2 030 kg",
+        "2 300 kg",
+        "230 kg"
+      ],
+      "answer": 1,
+      "why": "Hai tấn bằng 2 000 kg. Ba tạ bằng 300 kg. Cộng lại được 2 300 kg."
+    },
+    {
+      "q": "Làm tròn số 63 728 đến hàng nghìn được số nào?",
+      "options": [
+        "63 000",
+        "63 700",
+        "64 000"
+      ],
+      "answer": 2,
+      "why": "Chữ số hàng trăm là 7, lớn hơn hoặc bằng 5. Tăng hàng nghìn từ 3 lên 4 rồi thay các chữ số sau bằng 0."
+    },
+    {
+      "q": "Hai cạnh liền nhau của một hình chữ nhật tạo thành góc gì?",
+      "options": [
+        "Góc vuông",
+        "Góc nhọn",
+        "Góc bẹt"
+      ],
+      "answer": 0,
+      "why": "Hình chữ nhật có bốn góc vuông. Ở mỗi đỉnh, hai cạnh liền nhau gặp nhau và tạo một góc vuông."
+    }
+  ],
+  "4-2-math": [
+    {
+      "q": "Phân số nào bằng 3/4?",
+      "options": [
+        "6/8",
+        "4/5",
+        "3/8"
+      ],
+      "answer": 0,
+      "why": "Nhân cả tử số lẫn mẫu số với 2: 3 × 2 = 6 và 4 × 2 = 8. Phân số giữ nguyên giá trị."
+    },
+    {
+      "q": "Tính 2/7 + 3/7.",
+      "options": [
+        "5/14",
+        "5/7",
+        "6/7"
+      ],
+      "answer": 1,
+      "why": "Các phần đều là phần bảy. Cộng số phần 2 + 3 = 5 và giữ mẫu số 7."
+    },
+    {
+      "q": "Một khu vườn rộng 240 m². Rau chiếm 3/8 diện tích. Phần trồng rau rộng bao nhiêu?",
+      "options": [
+        "30 m²",
+        "120 m²",
+        "90 m²"
+      ],
+      "answer": 2,
+      "why": "Một phần tám khu vườn là 240 : 8 = 30 m². Ba phần như vậy rộng 30 × 3 = 90 m²."
+    },
+    {
+      "q": "Trung bình cộng của 18, 22 và 26 là bao nhiêu?",
+      "options": [
+        "22",
+        "33",
+        "66"
+      ],
+      "answer": 0,
+      "why": "Cộng ba số được 66. Có ba số nên chia 66 cho 3, được 22."
+    },
+    {
+      "q": "Hai tổ có tổng cộng 34 bạn. Tổ A nhiều hơn tổ B 4 bạn. Tổ B có bao nhiêu bạn?",
+      "options": [
+        "19 bạn",
+        "15 bạn",
+        "17 bạn"
+      ],
+      "answer": 1,
+      "why": "Bớt phần hơn 4 bạn khỏi tổng thì hai tổ bằng nhau. Tổ B có (34 − 4) : 2 = 15 bạn."
+    }
+  ],
+  "5-1-math": [
+    {
+      "q": "Chữ số 8 trong số 2,085 có giá trị bằng bao nhiêu?",
+      "options": [
+        "0,08",
+        "0,8",
+        "0,008"
+      ],
+      "answer": 0,
+      "why": "Sau dấu phẩy lần lượt là hàng phần mười, phần trăm, phần nghìn. Số 8 ở hàng phần trăm nên có giá trị 0,08."
+    },
+    {
+      "q": "Tính 12,5 + 3,76.",
+      "options": [
+        "15,81",
+        "16,26",
+        "16,76"
+      ],
+      "answer": 1,
+      "why": "Viết 12,5 thành 12,50. Đặt dấu phẩy thẳng cột rồi cộng 12,50 + 3,76 = 16,26."
+    },
+    {
+      "q": "Một dải ruy băng dài 4,8 m, chia thành 4 phần bằng nhau. Mỗi phần dài bao nhiêu?",
+      "options": [
+        "0,12 m",
+        "12 m",
+        "1,2 m"
+      ],
+      "answer": 2,
+      "why": "Đổi 4,8 m thành 48 dm rồi chia 4 được 12 dm, tức 1,2 m."
+    },
+    {
+      "q": "Một mảnh đất rộng 2,5 ha. Diện tích đó bằng bao nhiêu mét vuông?",
+      "options": [
+        "25 000 m²",
+        "2 500 m²",
+        "250 000 m²"
+      ],
+      "answer": 0,
+      "why": "Một héc-ta bằng 10 000 m². Lấy 2,5 × 10 000 = 25 000 m²."
+    },
+    {
+      "q": "Tính 3,4 × 0,2.",
+      "options": [
+        "6,8",
+        "0,68",
+        "0,068"
+      ],
+      "answer": 1,
+      "why": "Tính 34 × 2 = 68. Hai thừa số có tổng cộng hai chữ số sau dấu phẩy, nên tích là 0,68."
+    }
+  ],
+  "5-2-math": [
+    {
+      "q": "Lớp có 40 bạn, trong đó 15% tham gia đội cờ. Có mấy bạn trong đội cờ?",
+      "options": [
+        "15 bạn",
+        "6 bạn",
+        "4 bạn"
+      ],
+      "answer": 1,
+      "why": "Một phần trăm của 40 là 0,4. Lấy 40 × 15 : 100 = 6 bạn."
+    },
+    {
+      "q": "Một xe đi 90 km trong 2 giờ. Vận tốc trung bình là bao nhiêu?",
+      "options": [
+        "180 km/giờ",
+        "88 km/giờ",
+        "45 km/giờ"
+      ],
+      "answer": 2,
+      "why": "Vận tốc bằng quãng đường chia cho thời gian. Lấy 90 : 2 = 45 km/giờ."
+    },
+    {
+      "q": "Chiếc hộp hình hộp chữ nhật dài 5 cm, rộng 4 cm, cao 3 cm. Thể tích bằng bao nhiêu?",
+      "options": [
+        "60 cm³",
+        "12 cm³",
+        "20 cm³"
+      ],
+      "answer": 0,
+      "why": "Diện tích đáy là 5 × 4 = 20 cm². Nhân thêm chiều cao 3 cm được 60 cm³."
+    },
+    {
+      "q": "Một hình tam giác có đáy 12 m và chiều cao tương ứng 7 m. Diện tích là bao nhiêu?",
+      "options": [
+        "84 m²",
+        "42 m²",
+        "19 m²"
+      ],
+      "answer": 1,
+      "why": "Nhân độ dài đáy với chiều cao rồi chia 2: 12 × 7 : 2 = 42 m²."
+    },
+    {
+      "q": "Hộp có 2 bi đỏ và 3 bi xanh giống nhau về kích thước. Lấy ngẫu nhiên 1 bi. Khả năng lấy được bi đỏ là bao nhiêu?",
+      "options": [
+        "3/5",
+        "2/3",
+        "2/5"
+      ],
+      "answer": 2,
+      "why": "Có 5 viên bi với cơ hội được lấy như nhau. Trong đó 2 viên đỏ, nên khả năng lấy được bi đỏ là 2/5."
+    }
+  ],
+  "1-1-vi": [
+    {
+      "q": "Tiếng nào bắt đầu bằng âm m?",
+      "options": [
+        "bơ",
+        "cơ",
+        "mơ"
+      ],
+      "answer": 2,
+      "why": "Đọc chậm từng tiếng: mờ – ơ – mơ. Tiếng “mơ” bắt đầu bằng m."
+    },
+    {
+      "q": "Tiếng nào có vần an?",
+      "options": [
+        "bàn",
+        "bên",
+        "bông"
+      ],
+      "answer": 0,
+      "why": "Đánh vần “bờ – an – ban – huyền – bàn”. Phần vần là an."
+    },
+    {
+      "q": "Chọn tiếng có thanh sắc.",
+      "options": [
+        "là",
+        "lá",
+        "lạ"
+      ],
+      "answer": 1,
+      "why": "Dấu sắc nghiêng lên ở chữ á. “Là” mang thanh huyền và “lạ” mang thanh nặng."
+    },
+    {
+      "q": "Điền vào chỗ trống: Con … kêu meo meo.",
+      "options": [
+        "bò",
+        "cá",
+        "mèo"
+      ],
+      "answer": 2,
+      "why": "Âm thanh “meo meo” là tiếng của mèo. Đọc cả câu: “Con mèo kêu meo meo.”"
+    },
+    {
+      "q": "Đọc câu “Bé Na ôm bà.” Ai ôm bà?",
+      "options": [
+        "Bé Na",
+        "Bà",
+        "Mẹ"
+      ],
+      "answer": 0,
+      "why": "Em đọc từ đầu câu để tìm người làm việc “ôm bà”. Đó là bé Na."
+    }
+  ],
+  "1-2-vi": [
+    {
+      "q": "Đọc câu “Sau cơn mưa, bé thấy cầu vồng.” Bé thấy gì?",
+      "options": [
+        "Cầu vồng",
+        "Đám mây",
+        "Mặt trăng"
+      ],
+      "answer": 0,
+      "why": "Tìm từ sau tiếng “thấy” trong câu. Bé thấy cầu vồng sau cơn mưa."
+    },
+    {
+      "q": "Từ nào viết đúng tên đồ dùng để ngồi?",
+      "options": [
+        "gế",
+        "ghế",
+        "ghé"
+      ],
+      "answer": 1,
+      "why": "Trước ê ta viết gh. Tên đồ dùng để ngồi có âm ê và thanh sắc, viết là “ghế”."
+    },
+    {
+      "q": "Chọn dấu ở cuối câu “Em tên là gì…”",
+      "options": [
+        "Dấu chấm",
+        "Dấu phẩy",
+        "Dấu chấm hỏi"
+      ],
+      "answer": 2,
+      "why": "Câu này dùng để hỏi tên người khác, nên cuối câu đặt dấu chấm hỏi: “Em tên là gì?”"
+    },
+    {
+      "q": "Trong câu “Chim sẻ hót trên cành”, tiếng nào có vần ot?",
+      "options": [
+        "hót",
+        "chim",
+        "cành"
+      ],
+      "answer": 0,
+      "why": "Tiếng “hót” gồm âm h, vần ot và thanh sắc. Hai tiếng còn lại có vần im và anh."
+    },
+    {
+      "q": "Câu nào sắp xếp đúng?",
+      "options": [
+        "Tưới bé cây.",
+        "Bé tưới cây.",
+        "Cây bé tưới đang."
+      ],
+      "answer": 1,
+      "why": "Nói người làm trước là “bé”, sau đó là việc làm “tưới cây”. Đọc được câu trọn ý: “Bé tưới cây.”"
+    }
+  ],
+  "2-1-vi": [
+    {
+      "q": "Từ nào chỉ hoạt động?",
+      "options": [
+        "nhảy",
+        "xanh",
+        "sách"
+      ],
+      "answer": 0,
+      "why": "Ta có thể nói “bạn nhỏ đang nhảy”. “Xanh” chỉ màu sắc và “sách” chỉ đồ vật."
+    },
+    {
+      "q": "Chọn cách viết tên người đúng.",
+      "options": [
+        "mai Anh",
+        "Mai Anh",
+        "Mai anh"
+      ],
+      "answer": 1,
+      "why": "Tên riêng người Việt viết hoa chữ cái đầu mỗi tiếng. Vì vậy cả “Mai” và “Anh” đều viết hoa."
+    },
+    {
+      "q": "Đọc “Sáng nay, Bin nhặt chiếc khăn rồi đưa cho cô giáo.” Bin đưa vật gì cho cô?",
+      "options": [
+        "Quyển vở",
+        "Cây bút",
+        "Chiếc khăn"
+      ],
+      "answer": 2,
+      "why": "Đọc lại việc đầu tiên: Bin nhặt chiếc khăn. Đó chính là vật Bin đưa cho cô."
+    },
+    {
+      "q": "Tiếng nào điền vào chỗ trống để chỉ một đồ dùng học tập: “… kẻ”?",
+      "options": [
+        "thước",
+        "thuốc",
+        "thược"
+      ],
+      "answer": 0,
+      "why": "“Thước kẻ” là đồ dùng giúp em kẻ đường thẳng. Tiếng đúng là thước, có vần ươc và thanh sắc."
+    },
+    {
+      "q": "Câu nào dùng để hỏi?",
+      "options": [
+        "Bạn đang đọc sách.",
+        "Bạn ở đâu?",
+        "Hoa nở rồi."
+      ],
+      "answer": 1,
+      "why": "Cụm “ở đâu” yêu cầu người nghe cho biết địa điểm. Câu đó kết thúc bằng dấu chấm hỏi."
+    }
+  ],
+  "2-2-vi": [
+    {
+      "q": "Từ nào chỉ đặc điểm của quả chanh trong câu “Quả chanh nhỏ và chua”?",
+      "options": [
+        "quả",
+        "chua",
+        "chanh"
+      ],
+      "answer": 1,
+      "why": "Em tự hỏi “quả chanh thế nào?”. Từ “chua” nói về vị của quả nên là từ chỉ đặc điểm."
+    },
+    {
+      "q": "Đọc “Trời đổ mưa. An mở ô che cho em nhỏ.” An làm gì để em nhỏ khỏi ướt?",
+      "options": [
+        "Chạy về nhà",
+        "Gấp ô lại",
+        "Mở ô che cho em"
+      ],
+      "answer": 2,
+      "why": "Câu thứ hai kể việc An mở ô. Chiếc ô chắn mưa cho em nhỏ."
+    },
+    {
+      "q": "Chọn dấu thích hợp sau “cam” trong câu “Mẹ mua cam … xoài và táo.”",
+      "options": [
+        "Dấu phẩy",
+        "Dấu chấm hỏi",
+        "Dấu chấm"
+      ],
+      "answer": 0,
+      "why": "Cam, xoài và táo là các thứ cùng được liệt kê. Ta dùng dấu phẩy giữa cam và xoài."
+    },
+    {
+      "q": "Em vô ý làm rơi bút của bạn. Em nên nói gì?",
+      "options": [
+        "Xin chào bạn!",
+        "Mình xin lỗi, để mình nhặt giúp bạn.",
+        "Chúc mừng bạn!"
+      ],
+      "answer": 1,
+      "why": "Khi vô ý gây phiền cho bạn, em xin lỗi rồi làm một việc cụ thể để sửa lỗi, ở đây là nhặt bút."
+    },
+    {
+      "q": "Cặp từ nào có nghĩa trái ngược nhau?",
+      "options": [
+        "chạy – nhảy",
+        "bút – vở",
+        "cao – thấp"
+      ],
+      "answer": 2,
+      "why": "“Cao” và “thấp” chỉ hai đặc điểm chiều cao đối lập. Ví dụ: cây cau cao, bụi hoa thấp."
+    }
+  ],
+  "3-1-vi": [
+    {
+      "q": "Câu nào có hình ảnh so sánh?",
+      "options": [
+        "Mặt hồ rất êm.",
+        "Mặt hồ như tấm gương.",
+        "Mặt hồ có thuyền."
+      ],
+      "answer": 1,
+      "why": "Từ “như” nối hai hình ảnh mặt hồ và tấm gương. Cả hai đều có thể phẳng và phản chiếu ánh sáng."
+    },
+    {
+      "q": "Từ nào chỉ hoạt động của em bé?",
+      "options": [
+        "tròn",
+        "áo",
+        "reo"
+      ],
+      "answer": 2,
+      "why": "“Reo” là hành động phát ra tiếng khi vui mừng. Có thể đặt câu “Em bé reo lên.”"
+    },
+    {
+      "q": "Trong câu “Buổi sáng, Mai quét sân”, cụm nào cho biết thời gian?",
+      "options": [
+        "Buổi sáng",
+        "Mai",
+        "quét sân"
+      ],
+      "answer": 0,
+      "why": "Đặt câu hỏi “Mai quét sân khi nào?”. Câu trả lời là “buổi sáng”."
+    },
+    {
+      "q": "Điền chữ đúng vào câu “Bà kể một câu … cổ tích.”",
+      "options": [
+        "truyện tranh",
+        "chuyện",
+        "chuyền"
+      ],
+      "answer": 1,
+      "why": "Cụm quen thuộc là “kể một câu chuyện”. “Chuyền” là chuyển vật từ người này sang người khác."
+    },
+    {
+      "q": "Đọc “Gió thổi rơi chiếc mũ. Nam chạy theo nhặt cho bà.” Vì sao Nam chạy theo chiếc mũ?",
+      "options": [
+        "Để chơi trốn tìm",
+        "Để xem trời mưa",
+        "Để nhặt mũ giúp bà"
+      ],
+      "answer": 2,
+      "why": "Cụm “nhặt cho bà” nêu mục đích của Nam. Chi tiết này giúp em hiểu vì sao bạn chạy theo."
+    }
+  ],
+  "3-2-vi": [
+    {
+      "q": "Câu nào phù hợp để đề nghị bạn nói nhỏ?",
+      "options": [
+        "Bạn đang nói gì?",
+        "Mình nghe tiếng chim.",
+        "Bạn nói nhỏ một chút nhé!"
+      ],
+      "answer": 2,
+      "why": "Câu đầu trực tiếp đề nghị người nghe thực hiện việc “nói nhỏ”. Từ “nhé” làm lời đề nghị nhẹ nhàng."
+    },
+    {
+      "q": "Trong câu “Bên bờ ao, hoa súng nở tím”, cụm nào trả lời câu hỏi “Ở đâu?”?",
+      "options": [
+        "Bên bờ ao",
+        "hoa súng",
+        "nở tím"
+      ],
+      "answer": 0,
+      "why": "Câu hỏi “Hoa súng nở tím ở đâu?” yêu cầu tìm địa điểm. Cụm chỉ nơi chốn là “bên bờ ao”."
+    },
+    {
+      "q": "Đọc “Tú vun đất quanh gốc cây rồi lấy nước tưới.” Việc nào xảy ra trước?",
+      "options": [
+        "Lấy nước tưới",
+        "Vun đất quanh gốc",
+        "Hái quả"
+      ],
+      "answer": 1,
+      "why": "Từ “rồi” nối hai việc theo thứ tự thời gian. Việc vun đất đứng trước từ “rồi” nên xảy ra trước."
+    },
+    {
+      "q": "Từ nào cùng nghĩa với “chăm chỉ”?",
+      "options": [
+        "vội vàng",
+        "lơ đãng",
+        "siêng năng"
+      ],
+      "answer": 2,
+      "why": "Người siêng năng cố gắng làm việc đều đặn. Đó cũng là nghĩa của “chăm chỉ”."
+    },
+    {
+      "q": "Chọn câu có dấu ngoặc kép đánh dấu lời nói trực tiếp.",
+      "options": [
+        "Mẹ bảo: “Con cất sách nhé!”",
+        "Mẹ bảo con cất sách.",
+        "Mẹ nhìn quyển sách."
+      ],
+      "answer": 0,
+      "why": "Câu đầu ghi nguyên lời mẹ nói. Dấu hai chấm báo hiệu lời nói và ngoặc kép bao quanh lời ấy."
+    }
+  ],
+  "4-1-vi": [
+    {
+      "q": "Từ nào là danh từ trong câu “Đàn bướm bay qua vườn”?",
+      "options": [
+        "bay",
+        "qua",
+        "vườn"
+      ],
+      "answer": 2,
+      "why": "“Vườn” gọi tên một nơi nên là danh từ. “Bay” chỉ hoạt động của đàn bướm."
+    },
+    {
+      "q": "Từ nào là tính từ trong câu “Con đường làng uốn quanh ngọn đồi xanh”?",
+      "options": [
+        "xanh",
+        "đồi",
+        "đường"
+      ],
+      "answer": 0,
+      "why": "“Xanh” miêu tả màu sắc của ngọn đồi nên là tính từ. Đồi và đường đều là danh từ."
+    },
+    {
+      "q": "Câu nào sử dụng biện pháp nhân hoá?",
+      "options": [
+        "Bông cúc có cánh vàng.",
+        "Bông cúc mỉm cười trong nắng.",
+        "Bông cúc mọc sát hàng rào."
+      ],
+      "answer": 1,
+      "why": "“Mỉm cười” vốn là hoạt động của người. Gán hoạt động này cho bông cúc làm hình ảnh hoa sinh động hơn."
+    },
+    {
+      "q": "Trong từ “lấp lánh”, hai tiếng giống nhau ở phần nào?",
+      "options": [
+        "Phần vần",
+        "Cả âm đầu và vần",
+        "Âm đầu"
+      ],
+      "answer": 2,
+      "why": "Tiếng “lấp” và “lánh” đều có âm đầu l. Hai phần vần là âp và anh, tạo thành từ láy âm đầu."
+    },
+    {
+      "q": "Đọc “Mưa xối xuống sân. Hà đứng dưới mái hiên, ôm chú mèo ướt vào lòng.” Chi tiết nào thể hiện Hà thương mèo?",
+      "options": [
+        "Ôm chú mèo ướt vào lòng",
+        "Mưa xối xuống sân",
+        "Sân trường có mái hiên"
+      ],
+      "answer": 0,
+      "why": "Tình cảm của Hà thể hiện qua hành động chăm sóc con vật đang ướt. Chi tiết ôm mèo cho thấy sự dịu dàng đó."
+    }
+  ],
+  "4-2-vi": [
+    {
+      "q": "Trong câu “Trên sân, các bạn nhỏ đang nhảy dây”, chủ ngữ là gì?",
+      "options": [
+        "các bạn nhỏ",
+        "Trên sân",
+        "đang nhảy dây"
+      ],
+      "answer": 0,
+      "why": "Hỏi “Ai đang nhảy dây?” để tìm chủ ngữ. “Trên sân” chỉ nơi chốn, còn “đang nhảy dây” là vị ngữ."
+    },
+    {
+      "q": "Trạng ngữ trong câu “Nhờ được tưới đều, luống rau lớn rất nhanh” cho biết điều gì?",
+      "options": [
+        "Thời gian",
+        "Nguyên nhân",
+        "Địa điểm"
+      ],
+      "answer": 1,
+      "why": "Cụm bắt đầu bằng “nhờ” giải thích vì sao luống rau lớn nhanh. Đó là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "q": "Cách mở bài nào giới thiệu trực tiếp cây em định tả?",
+      "options": [
+        "Tuổi thơ em có bao kỉ niệm.",
+        "Mỗi mùa mang một hương sắc riêng.",
+        "Giữa sân nhà em có một cây khế."
+      ],
+      "answer": 2,
+      "why": "Câu đầu nêu ngay đối tượng là cây khế và vị trí của nó. Người đọc biết ngay bài sẽ miêu tả cây nào."
+    },
+    {
+      "q": "Câu nào sử dụng so sánh để tả tiếng suối?",
+      "options": [
+        "Tiếng suối trong như tiếng đàn.",
+        "Tiếng suối vang cả khu rừng.",
+        "Suối chảy quanh tảng đá."
+      ],
+      "answer": 0,
+      "why": "Từ “như” nối tiếng suối với tiếng đàn. Điểm giống nhau được nhấn mạnh là âm thanh trong trẻo."
+    },
+    {
+      "q": "Đọc “Bầy chim thôi ríu rít. Mặt trời khuất sau đồi, bóng cây dài trên cỏ.” Cảnh được tả vào lúc nào?",
+      "options": [
+        "Giữa trưa",
+        "Chiều muộn",
+        "Sáng sớm"
+      ],
+      "answer": 1,
+      "why": "Mặt trời khuất sau đồi và bóng cây dài là những dấu hiệu của cuối buổi chiều. Hai chi tiết cùng gợi ra thời điểm ấy."
+    }
+  ],
+  "5-1-vi": [
+    {
+      "q": "Trong câu “Nam đọc sách rồi cất nó vào cặp”, từ “nó” thay cho từ nào?",
+      "options": [
+        "sách",
+        "Nam",
+        "cặp"
+      ],
+      "answer": 0,
+      "why": "Nam cất vật vừa đọc vào cặp. Đại từ “nó” thay cho “sách”, giúp câu tránh lặp từ."
+    },
+    {
+      "q": "Từ “chân” trong cụm nào được dùng với nghĩa chuyển?",
+      "options": [
+        "bàn chân em",
+        "chân núi",
+        "đau chân trái"
+      ],
+      "answer": 1,
+      "why": "“Chân núi” chỉ phần dưới cùng của núi, có vị trí tương tự chân trong cơ thể. Hai cụm còn lại chỉ bộ phận cơ thể."
+    },
+    {
+      "q": "Chọn từ đồng nghĩa với “bao la” khi tả biển.",
+      "options": [
+        "trong vắt",
+        "êm đềm",
+        "mênh mông"
+      ],
+      "answer": 2,
+      "why": "“Bao la” và “mênh mông” cùng gợi một không gian rộng lớn. Hai từ còn lại nói về độ trong hay sự yên tĩnh."
+    },
+    {
+      "q": "Chọn kết từ thích hợp: “Con đường còn xa … chúng em vẫn bước đều.”",
+      "options": [
+        "nhưng",
+        "vì",
+        "để"
+      ],
+      "answer": 0,
+      "why": "Hai ý có sự tương phản: đường xa mà các bạn vẫn đi đều. Từ “nhưng” thể hiện quan hệ đó."
+    },
+    {
+      "q": "Đọc “Mỗi sáng, ông đặt một bát nước dưới gốc cây để chim sẻ uống.” Chi tiết nào nói rõ mục đích của ông?",
+      "options": [
+        "mỗi sáng",
+        "để chim sẻ uống",
+        "dưới gốc cây"
+      ],
+      "answer": 1,
+      "why": "Cụm mở đầu bằng “để” trả lời câu hỏi ông làm vậy để làm gì. Hai cụm còn lại nêu thời gian và vị trí."
+    }
+  ],
+  "5-2-vi": [
+    {
+      "q": "Câu nào là câu ghép?",
+      "options": [
+        "Mặt hồ xanh và trong.",
+        "Gió ngừng thổi, mặt hồ phẳng lặng.",
+        "Mấy chú cá đang bơi sát bờ."
+      ],
+      "answer": 1,
+      "why": "Câu đầu có hai cụm chủ ngữ – vị ngữ: “gió / ngừng thổi” và “mặt hồ / phẳng lặng”. Mỗi cụm tạo thành một vế câu."
+    },
+    {
+      "q": "Hai câu “Hoa giấy đã nở. Hoa giấy phủ kín cổng nhà.” liên kết bằng cách nào?",
+      "options": [
+        "Thay thế từ ngữ",
+        "Dùng từ nối “vì vậy”",
+        "Lặp từ ngữ"
+      ],
+      "answer": 2,
+      "why": "Cụm “hoa giấy” xuất hiện ở cả hai câu. Việc lặp lại giúp người đọc nhận ra hai câu cùng nói về một loài cây."
+    },
+    {
+      "q": "Điền cặp từ thích hợp: “… trời mưa to … trận bóng phải hoãn.”",
+      "options": [
+        "Vì – nên",
+        "Tuy – nhưng",
+        "Nếu – thì có lẽ đã không"
+      ],
+      "answer": 0,
+      "why": "Trời mưa to là nguyên nhân, trận bóng phải hoãn là kết quả. Cặp “vì – nên” diễn đạt quan hệ ấy."
+    },
+    {
+      "q": "Đọc “Linh ghi lại từng lần thử. Sang lần thứ năm, chiếc diều giấy cuối cùng cũng bay.” Phẩm chất nào nổi bật nhất của Linh?",
+      "options": [
+        "Rụt rè",
+        "Kiên trì",
+        "Nóng vội"
+      ],
+      "answer": 1,
+      "why": "Linh thử nhiều lần, ghi lại kết quả và tiếp tục đến lần thứ năm. Những việc đó thể hiện sự kiên trì."
+    },
+    {
+      "q": "Câu nào nêu lí lẽ phù hợp cho ý kiến “Lớp nên có một góc đọc sách”?",
+      "options": [
+        "Hôm qua trời có mưa.",
+        "Chiếc bàn ấy màu nâu.",
+        "Góc đọc giúp các bạn dễ tìm sách và chia sẻ điều đã đọc."
+      ],
+      "answer": 2,
+      "why": "Một lí lẽ cần giải thích vì sao ý kiến đáng được ủng hộ. Lợi ích tìm và chia sẻ sách trực tiếp làm rõ đề xuất lập góc đọc."
+    }
+  ],
+  "1-1-en": [
+    {
+      "q": "Khi gặp bạn, em nói lời chào nào?",
+      "options": [
+        "Bye!",
+        "Red!",
+        "Hello!"
+      ],
+      "answer": 2,
+      "why": "“Hello!” nghĩa là “Xin chào!”. “Bye!” dùng khi tạm biệt, còn “red” là màu đỏ."
+    },
+    {
+      "q": "Từ nào chỉ một quả bóng?",
+      "options": [
+        "ball",
+        "pen",
+        "cat"
+      ],
+      "answer": 0,
+      "why": "“Ball” là quả bóng. Em thử hình dung quả bóng và đọc từ “ball”."
+    },
+    {
+      "q": "Từ “cat” chỉ con vật nào?",
+      "options": [
+        "Con chó",
+        "Con mèo",
+        "Con gà"
+      ],
+      "answer": 1,
+      "why": "“Cat” là con mèo. Khi nhìn thấy mèo, em có thể chỉ vào nó và nói “a cat”."
+    },
+    {
+      "q": "Quả cà chua chín có màu đỏ. Từ nào có nghĩa là “đỏ”?",
+      "options": [
+        "blue",
+        "green",
+        "red"
+      ],
+      "answer": 2,
+      "why": "“Red” chỉ màu đỏ. “Blue” chỉ màu xanh dương và “green” chỉ màu xanh lá."
+    },
+    {
+      "q": "Từ “two” chỉ số mấy?",
+      "options": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "why": "Em đếm “one, two, three”, tương ứng với 1, 2, 3. “Two” đứng thứ hai."
+    }
+  ],
+  "1-2-en": [
+    {
+      "q": "Em dùng một quyển sách để đọc. Chọn từ chỉ quyển sách.",
+      "options": [
+        "book",
+        "bag",
+        "bike"
+      ],
+      "answer": 0,
+      "why": "“Book” là quyển sách. “Bag” là chiếc túi, còn “bike” là xe đạp."
+    },
+    {
+      "q": "Từ tiếng Anh nào chỉ con cá?",
+      "options": [
+        "dog",
+        "fish",
+        "bird"
+      ],
+      "answer": 1,
+      "why": "“Fish” là con cá. Em có thể nói “a fish” khi chỉ vào một con cá."
+    },
+    {
+      "q": "Từ “yellow” chỉ màu nào?",
+      "options": [
+        "Màu đen",
+        "Màu hồng",
+        "Màu vàng"
+      ],
+      "answer": 2,
+      "why": "“Yellow” là màu vàng, như màu của quả chuối chín."
+    },
+    {
+      "q": "Bạn vẫy tay lúc ra về. Em chọn lời nào?",
+      "options": [
+        "Goodbye!",
+        "Hello!",
+        "A pen."
+      ],
+      "answer": 0,
+      "why": "“Goodbye!” nghĩa là “Tạm biệt!”. Em dùng khi rời đi hoặc tiễn bạn."
+    },
+    {
+      "q": "Từ nào bắt đầu bằng cùng chữ cái với “sun”?",
+      "options": [
+        "cat",
+        "six",
+        "fox"
+      ],
+      "answer": 1,
+      "why": "“Sun” và “six” đều có chữ đầu là s. Hãy nhìn chữ đầu của từng từ rồi đọc to."
+    }
+  ],
+  "2-1-en": [
+    {
+      "q": "Từ nào chỉ cây bút chì?",
+      "options": [
+        "pencil",
+        "table",
+        "ruler"
+      ],
+      "answer": 0,
+      "why": "“Pencil” là bút chì. “Ruler” là thước kẻ và “table” là cái bàn."
+    },
+    {
+      "q": "Chọn từ chỉ người mẹ.",
+      "options": [
+        "brother",
+        "mother",
+        "father"
+      ],
+      "answer": 1,
+      "why": "“Mother” là mẹ. “Brother” là anh hoặc em trai, còn “father” là bố."
+    },
+    {
+      "q": "Đọc “a green frog”. Chú ếch có màu gì?",
+      "options": [
+        "Xanh dương",
+        "Trắng",
+        "Xanh lá"
+      ],
+      "answer": 2,
+      "why": "Trong cụm này, “frog” là ếch và “green” là xanh lá. Từ chỉ màu đứng trước tên con vật."
+    },
+    {
+      "q": "Hãy chọn số ứng với từ “eight”.",
+      "options": [
+        "8",
+        "5",
+        "9"
+      ],
+      "answer": 0,
+      "why": "“Eight” là tám. Em có thể đếm “six, seven, eight” và giơ thêm một ngón ở mỗi số."
+    },
+    {
+      "q": "Khi nhận được quà, em nói gì?",
+      "options": [
+        "Good night!",
+        "Thank you!",
+        "Stand up!"
+      ],
+      "answer": 1,
+      "why": "“Thank you!” là lời cảm ơn người tặng quà. “Good night!” là lời chúc ngủ ngon."
+    }
+  ],
+  "2-2-en": [
+    {
+      "q": "Em thấy một chiếc xe đạp. Từ nào gọi đúng đồ vật này?",
+      "options": [
+        "kite",
+        "bike",
+        "cake"
+      ],
+      "answer": 1,
+      "why": "“Bike” chỉ xe đạp. Chú ý chữ đầu: “kite” là cái diều."
+    },
+    {
+      "q": "Bé nói “I like milk.” Bé thích gì?",
+      "options": [
+        "Nước lọc",
+        "Nước cam",
+        "Sữa"
+      ],
+      "answer": 2,
+      "why": "“I like” nghĩa là “mình thích”, còn “milk” là sữa. Ghép lại thành “Mình thích sữa.”"
+    },
+    {
+      "q": "Em nghe cô nói “Sit down, please.” Em cần làm gì?",
+      "options": [
+        "Ngồi xuống",
+        "Đứng lên",
+        "Mở sách"
+      ],
+      "answer": 0,
+      "why": "“Sit down” là ngồi xuống. “Please” làm lời yêu cầu lịch sự hơn."
+    },
+    {
+      "q": "Chọn từ có nghĩa là “con hổ”.",
+      "options": [
+        "turtle",
+        "tiger",
+        "rabbit"
+      ],
+      "answer": 1,
+      "why": "“Tiger” là con hổ, “turtle” là con rùa và “rabbit” là con thỏ."
+    },
+    {
+      "q": "Trong câu “It is sunny”, thời tiết như thế nào?",
+      "options": [
+        "Trời mưa",
+        "Trời lạnh",
+        "Trời có nắng"
+      ],
+      "answer": 2,
+      "why": "“Sunny” có nghĩa là có nắng. Em có thể liên hệ với “sun”, nghĩa là mặt trời."
+    }
+  ],
+  "3-1-en": [
+    {
+      "q": "Điền từ vào câu “What is … name?” khi em hỏi tên bạn.",
+      "options": [
+        "I",
+        "your",
+        "me"
+      ],
+      "answer": 1,
+      "why": "Hỏi tên người đối diện dùng “your name”, nghĩa là “tên của bạn”. Câu trả lời có thể là “My name is Mai.”"
+    },
+    {
+      "q": "Bạn hỏi “How old are you?” Em trả lời câu nào?",
+      "options": [
+        "I am fine.",
+        "It is blue.",
+        "I am eight."
+      ],
+      "answer": 2,
+      "why": "“How old” hỏi tuổi. “I am eight” là cách nói em tám tuổi."
+    },
+    {
+      "q": "Chọn tiếng Anh cho câu “Đây là chiếc cặp của mình.”",
+      "options": [
+        "This is my bag.",
+        "That is your cat.",
+        "These are my pens."
+      ],
+      "answer": 0,
+      "why": "“This is” dùng để giới thiệu một vật ở gần. “My bag” là chiếc cặp của mình."
+    },
+    {
+      "q": "Đọc “Touch your nose!” rồi chọn việc cần làm.",
+      "options": [
+        "Mở miệng",
+        "Chạm tay vào mũi",
+        "Nhắm mắt"
+      ],
+      "answer": 1,
+      "why": "“Touch” là chạm vào và “nose” là mũi. Em chạm tay vào mũi mình."
+    },
+    {
+      "q": "Điền vào câu “I … a student.”",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 2,
+      "why": "Chủ ngữ “I” đi với “am”. Câu đầy đủ “I am a student” nghĩa là em là một học sinh."
+    }
+  ],
+  "3-2-en": [
+    {
+      "q": "Điền từ: “There … two chairs in the room.”",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer": 2,
+      "why": "“Two chairs” là hai chiếc ghế, ở số nhiều. Ta dùng “There are” trước một nhóm từ số nhiều."
+    },
+    {
+      "q": "Đọc “My ball is under the bed.” Quả bóng ở đâu?",
+      "options": [
+        "Dưới giường",
+        "Trên giường",
+        "Cạnh cửa"
+      ],
+      "answer": 0,
+      "why": "“Under” nghĩa là “ở dưới” và “the bed” là chiếc giường. Vậy bóng ở dưới giường."
+    },
+    {
+      "q": "Chọn câu trả lời cho “Do you have a pet?” khi em có nuôi thú cưng.",
+      "options": [
+        "Yes, it is.",
+        "Yes, I do.",
+        "I am ten."
+      ],
+      "answer": 1,
+      "why": "Câu hỏi bắt đầu bằng “Do you…?”. Trả lời khẳng định ngắn dùng “Yes, I do.”"
+    },
+    {
+      "q": "Đọc “My sister has a doll. She plays with it after school.” Em gái chơi với gì?",
+      "options": [
+        "Quả bóng",
+        "Ô tô đồ chơi",
+        "Búp bê"
+      ],
+      "answer": 2,
+      "why": "“A doll” là một con búp bê. “It” trong câu sau chỉ lại con búp bê vừa nhắc tới."
+    },
+    {
+      "q": "Điền từ: “He has three ….”",
+      "options": [
+        "kites",
+        "kite",
+        "a kite"
+      ],
+      "answer": 0,
+      "why": "“Three” là ba nên cần danh từ số nhiều. Thêm s vào “kite” thành “kites”."
+    }
+  ],
+  "4-1-en": [
+    {
+      "q": "Chọn câu trả lời phù hợp: “What time do you get up?”",
+      "options": [
+        "On Monday.",
+        "In the kitchen.",
+        "At six o’clock."
+      ],
+      "answer": 2,
+      "why": "“What time” hỏi giờ. “At six o’clock” cho biết em thức dậy lúc sáu giờ."
+    },
+    {
+      "q": "Điền từ: “Mai … to school on Monday.”",
+      "options": [
+        "goes",
+        "go",
+        "going"
+      ],
+      "answer": 0,
+      "why": "Khi nói về thói quen ở hiện tại với “Mai”, động từ “go” đổi thành “goes”."
+    },
+    {
+      "q": "Em có thể bơi. Chọn câu trả lời cho “Can you swim?”",
+      "options": [
+        "Yes, I do.",
+        "Yes, I can.",
+        "Yes, I am."
+      ],
+      "answer": 1,
+      "why": "Câu hỏi dùng “can” để hỏi khả năng. Em nhắc lại “can” trong câu trả lời ngắn."
+    },
+    {
+      "q": "Đọc “We have English on Wednesdays.” Lớp học Tiếng Anh vào ngày nào?",
+      "options": [
+        "Thứ Năm",
+        "Thứ Ba",
+        "Thứ Tư"
+      ],
+      "answer": 2,
+      "why": "“Wednesday” là thứ Tư. “On Wednesdays” cho biết việc đó diễn ra vào các ngày thứ Tư."
+    },
+    {
+      "q": "Điền từ: “My birthday is … May.”",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": 0,
+      "why": "Dùng “in” trước tên tháng khi chỉ nêu tháng. Câu này có nghĩa là sinh nhật em vào tháng Năm."
+    }
+  ],
+  "4-2-en": [
+    {
+      "q": "Đọc “My aunt works in a hospital. She is a nurse.” Cô của bạn nhỏ làm nghề gì?",
+      "options": [
+        "Y tá",
+        "Giáo viên",
+        "Nông dân"
+      ],
+      "answer": 0,
+      "why": "“Hospital” cho biết nơi làm việc là bệnh viện. Câu tiếp theo nêu rõ “a nurse”, tức là y tá."
+    },
+    {
+      "q": "Điền từ: “The boys are … football now.”",
+      "options": [
+        "play",
+        "playing",
+        "plays"
+      ],
+      "answer": 1,
+      "why": "“Now” cho biết hoạt động đang diễn ra. Sau “are”, dùng động từ thêm -ing là “playing”."
+    },
+    {
+      "q": "Chọn câu hỏi để biết giá chiếc áo.",
+      "options": [
+        "What colour is this shirt?",
+        "Where is this shirt?",
+        "How much is this shirt?"
+      ],
+      "answer": 2,
+      "why": "“How much” dùng để hỏi giá. “What colour” hỏi màu, còn “where” hỏi vị trí."
+    },
+    {
+      "q": "Đọc “It is rainy today. Ben takes an umbrella.” Vì sao Ben mang ô?",
+      "options": [
+        "Vì trời mưa",
+        "Vì trời có tuyết",
+        "Vì trời nóng"
+      ],
+      "answer": 0,
+      "why": "“Rainy” nghĩa là có mưa. Chiếc ô giúp Ben tránh bị ướt khi ra ngoài."
+    },
+    {
+      "q": "Điền từ: “I was at the zoo … Sunday.”",
+      "options": [
+        "next",
+        "last",
+        "tomorrow"
+      ],
+      "answer": 1,
+      "why": "“Was” nói về quá khứ. “Last Sunday” là Chủ nhật vừa qua, phù hợp với thời điểm đã xảy ra."
+    }
+  ],
+  "5-1-en": [
+    {
+      "q": "Điền từ: “Hoa usually … her homework after dinner.”",
+      "options": [
+        "does",
+        "do",
+        "doing"
+      ],
+      "answer": 0,
+      "why": "“Usually” cho biết đây là thói quen. Với chủ ngữ “Hoa”, động từ “do” chuyển thành “does”."
+    },
+    {
+      "q": "Bạn hỏi “How often do you go swimming?” Câu nào trả lời đúng trọng tâm?",
+      "options": [
+        "At the pool.",
+        "Twice a week.",
+        "With my dad."
+      ],
+      "answer": 1,
+      "why": "“How often” hỏi mức độ thường xuyên. “Twice a week” cho biết hoạt động lặp lại hai lần mỗi tuần."
+    },
+    {
+      "q": "Đọc “We visited our grandparents last weekend. We helped them in the garden.” Các bạn đã giúp ông bà ở đâu?",
+      "options": [
+        "Trong bếp",
+        "Ở thư viện",
+        "Trong vườn"
+      ],
+      "answer": 2,
+      "why": "Cụm “in the garden” ở câu thứ hai nêu địa điểm. “Last weekend” trong câu đầu chỉ thời gian."
+    },
+    {
+      "q": "Điền từ: “Yesterday, I … a picture of my school.”",
+      "options": [
+        "drew",
+        "draw",
+        "draws"
+      ],
+      "answer": 0,
+      "why": "“Yesterday” là hôm qua nên dùng quá khứ đơn. Dạng quá khứ của “draw” là “drew”."
+    },
+    {
+      "q": "Đọc “I would like to be a writer because I love telling stories.” Vì sao bạn nhỏ muốn trở thành nhà văn?",
+      "options": [
+        "Vì bạn thích nấu ăn",
+        "Vì bạn thích kể chuyện",
+        "Vì bạn thích đi tàu"
+      ],
+      "answer": 1,
+      "why": "Tìm ý sau “because”: “I love telling stories” nghĩa là “mình rất thích kể chuyện”. Đó là lí do chọn nghề."
+    }
+  ],
+  "5-2-en": [
+    {
+      "q": "Chọn câu hỏi phù hợp với câu trả lời “Go straight and turn left.”",
+      "options": [
+        "How was your trip?",
+        "How can I get to the museum?",
+        "How often do you read?"
+      ],
+      "answer": 1,
+      "why": "Câu trả lời chỉ đường: đi thẳng rồi rẽ trái. Vì vậy cần câu hỏi cách đến bảo tàng."
+    },
+    {
+      "q": "Điền từ: “This river is … than that stream.”",
+      "options": [
+        "longest",
+        "long",
+        "longer"
+      ],
+      "answer": 2,
+      "why": "Từ “than” báo hiệu so sánh hai sự vật. Với tính từ ngắn “long”, thêm -er thành “longer”."
+    },
+    {
+      "q": "Đọc “We will visit the beach next Saturday if it is sunny.” Các bạn dự định đi biển khi nào?",
+      "options": [
+        "Thứ Bảy tới",
+        "Thứ Bảy tuần trước",
+        "Chủ nhật tới"
+      ],
+      "answer": 0,
+      "why": "“Next Saturday” nghĩa là thứ Bảy tới. “If it is sunny” nêu điều kiện để thực hiện dự định."
+    },
+    {
+      "q": "Điền từ: “There … a sports festival at our school next month.”",
+      "options": [
+        "was",
+        "will be",
+        "were"
+      ],
+      "answer": 1,
+      "why": "“Next month” chỉ thời gian tương lai. Cấu trúc “There will be…” cho biết sẽ có một sự kiện."
+    },
+    {
+      "q": "Đọc “Minh walked to the library because his bike was broken.” Minh đến thư viện bằng cách nào?",
+      "options": [
+        "Đi xe đạp",
+        "Đi xe buýt",
+        "Đi bộ"
+      ],
+      "answer": 2,
+      "why": "Động từ “walked” cho biết Minh đi bộ. Xe đạp xuất hiện trong câu để giải thích lí do Minh phải đi bộ."
+    }
+  ]
+}

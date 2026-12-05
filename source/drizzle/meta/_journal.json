@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796379539519,
+      "tag": "0000_confused_agent_brand",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796383455043,
+      "tag": "0001_worthless_imperial_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796433307079,
+      "tag": "0002_approve_semester_papers",
+      "breakpoints": true
+    }
+  ]
+}

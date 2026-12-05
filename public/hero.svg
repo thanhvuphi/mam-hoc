@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 195" fill="none">
+<defs>
+ <linearGradient id="star" x1=".15" y1="0" x2=".85" y2=".9" gradientUnits="objectBoundingBox"><stop stop-color="#fff19a"/><stop offset=".48" stop-color="#ffdb54"/><stop offset="1" stop-color="#ffae29"/></linearGradient>
+ <linearGradient id="mint" x2="1" y2="1"><stop stop-color="#91f4d9"/><stop offset="1" stop-color="#4dbfae"/></linearGradient>
+ <linearGradient id="rose" x2=".9" y2="1"><stop stop-color="#ffb4b9"/><stop offset="1" stop-color="#e37595"/></linearGradient>
+ <path id="shape" d="M172 23 Q178 10 185 23 L199 48 Q201 52 206 53 L235 57 Q249 59 239 70 L219 90 Q216 93 217 98 L221 126 Q223 141 209 135 L183 122 Q179 120 175 122 L148 135 Q134 141 136 126 L141 98 Q142 94 138 90 L117 70 Q106 58 122 56 L151 52 Q155 51 157 47Z"/>
+ <path id="tw" d="M0 -9 Q1.5 -2 8 0 Q1.5 1.5 0 9 Q-1.4 1.5 -8 0 Q-1.5 -2 0 -9Z"/>
+</defs>
+<ellipse cx="184" cy="181" rx="102" ry="9" fill="#4f36a3" opacity=".2"/>
+<g stroke="#e5d9ff" stroke-linecap="round" opacity=".64"><path d="M30 126c-17-17 4-38 20-25 13 12-17 36-29 18-8-13 3-30 17-46" stroke-dasharray="3 5"/><path d="M269 48c14-22 43-18 44-3 2 13-19 15-18 1 1-10 17-13 27-18" stroke-dasharray="3 5"/></g>
+<g fill="#ffe58d"><use href="#tw" transform="translate(56 51) rotate(10) scale(.95)"/><use href="#tw" transform="translate(283 113) rotate(5) scale(1.05)"/><use href="#tw" transform="translate(111 20) scale(.5)"/></g><g fill="#e5ddff"><use href="#tw" transform="translate(309 85) scale(.5)"/><use href="#tw" transform="translate(80 124) scale(.6)"/><circle cx="249" cy="23" r="2"/><circle cx="94" cy="68" r="2.5"/></g>
+<!-- Bound exercise books -->
+<g stroke-linejoin="round">
+<path d="m95 155 63-18 107 14v14l-61 20-109-16q-5-7 0-14" fill="#7288da" stroke="#5552a4" stroke-width="2"/>
+<path d="m100 156 104 15 56-17v9l-56 18-104-15z" fill="#fff6df"/><path d="m109 160 94 14 49-15m-142 4 93 14" stroke="#ded7c8"/>
+<path d="m95 155 62-20 108 15-61 21z" fill="url(#mint)" stroke="#5aaea9" stroke-width="1.8"/>
+<path d="m105 141 46-19 104 10 1 10-46 22-104-12q-5-5-1-11" fill="#cb668e" stroke="#a15a8c" stroke-width="1.8"/>
+<path d="m111 141 99 13 41-19 .2 6-41 19-99-11z" fill="#fff2d9"/><path d="m115 145 93 12 39-17" stroke="#e6cdbd"/>
+<path d="m105 141 47-21 105 11-47 23z" fill="url(#rose)" stroke="#c7769a" stroke-width="1.8"/>
+</g>
+<!-- Legs and sneakers -->
+<path d="M157 121q2 15-7 19m51-21q-2 14 6 20" stroke="#896543" stroke-width="7" stroke-linecap="round"/>
+<path d="M151 133q-5-2-10 0-11 3-12 9-1 5 8 5l15-2q6-1 4-7zM204 133q6-3 12 1 11 6 9 10-1 4-11 2l-11-2q-6-3 1-11" fill="#393659" stroke="#423750" stroke-width="1.8"/><path d="M131 144q6 2 21-2m52-1q14 5 19 2" stroke="#d7d6ed" stroke-width="2.2" stroke-linecap="round"/>
+<!-- Pencil and arms -->
+<path d="M145 91q-21 20-35 4" stroke="#e79b2c" stroke-width="9" stroke-linecap="round"/><path d="M139 95q-15 13-26 3" stroke="#ffe076" stroke-width="4" stroke-linecap="round"/>
+<g transform="rotate(-28 106 76)"><path d="M100 42q6-5 12 0v65l-6 13-6-13z" fill="#ffd97a" stroke="#aa723f" stroke-width="1.5"/><path d="M101 49h10v56h-10z" fill="#ffa85a"/><path d="M103 50v54" stroke="#fff0ab" stroke-width="2"/><path d="m103 114 3 6 3-6" fill="#544759"/><path d="M100 45h12v8h-12z" fill="#d3e0e8"/><path d="M100 43v-4q0-5 6-5t6 5v4z" fill="#ffabc0" stroke="#ae7191" stroke-width="1.3"/></g>
+<path d="M114 100q-11-1-9-8 2-5 7-2-1-7 3-6 5 2 6 8" fill="#ffce6a" stroke="#d39849" stroke-width="1.6"/>
+<path d="M216 88q23 4 28-6" stroke="#e9a337" stroke-width="9" stroke-linecap="round"/><path d="M239 88q-2-7 2-9l3 2q2-9 6-6 5 3 0 10-4 7-11 3" fill="#ffda72" stroke="#e5a849" stroke-width="1.5"/>
+<!-- Five-point face -->
+<use href="#shape" transform="translate(2 4)" fill="#dc962f" stroke="#c38736" stroke-width="2.3"/>
+<use href="#shape" fill="url(#star)" stroke="#e6a03b" stroke-width="2"/>
+<path d="M121 61l31-6q5-1 8-5l13-25" stroke="#fff5af" stroke-width="4" stroke-linecap="round"/>
+<g fill="#4a3643"><ellipse cx="161" cy="79" rx="4.5" ry="7"/><ellipse cx="192" cy="79" rx="4.5" ry="7"/></g><g fill="white"><circle cx="162" cy="76.5" r="1.6"/><circle cx="193" cy="76.5" r="1.6"/></g>
+<path d="M170 91q7 5 15-1-1 12-8 12-5 0-7-11" fill="#784043"/><path d="M174 99q3-5 8-3-3 8-8 3" fill="#fc918d"/>
+<ellipse cx="150.5" cy="89" rx="7.5" ry="4.2" fill="#ffa07d"/><ellipse cx="203" cy="89" rx="7.5" ry="4.2" fill="#ffa07d"/>
+</svg>
